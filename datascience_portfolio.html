@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Data Science Portfolio</title>
+  <style>
+    :root{
+      --max-width:1100px;
+      --accent:#0b6cf3;
+      --muted:#555;
+      --bg:#f5f7fb;
+      --card:#fff;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto;
+    }
+    body{margin:0;background:var(--bg);color:#111;line-height:1.6}
+    .container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+    header{background:#fff;border-bottom:1px solid #e5e9f2;padding:1.5rem 0}
+    h1{margin:0;font-size:2rem}
+    nav a{margin-right:1rem;color:var(--accent);text-decoration:none;font-weight:500}
+    .section{background:var(--card);padding:1.5rem;margin:1.2rem 0;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+    .project-card{padding:1rem;border:1px solid #e6e6e6;border-radius:10px;background:#fff}
+    .project-card h3{margin-top:0}
+    footer{text-align:center;padding:2rem 0;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Data Science Portfolio</h1>
+      <p class="tagline">Machine Learning • Analytics • Visualization • Python • SQL</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>I am a data science student passionate about transforming raw information into meaningful insights. My work focuses on machine learning, statistical modeling, and building clear, compelling visualizations that support data-driven decisions.</p>
+      <p>I enjoy exploring real-world datasets, solving analytical problems, and creating models that reveal patterns and predictions.</p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li><strong>Programming:</strong> Python (NumPy, Pandas, Scikit-learn), R</li>
+        <li><strong>Data Visualization:</strong> Matplotlib, Seaborn, Plotly</li>
+        <li><strong>Databases:</strong> SQL (PostgreSQL, MySQL)</li>
+        <li><strong>Machine Learning:</strong> Regression, Classification, Clustering, Feature Engineering</li>
+        <li><strong>Tools:</strong> GitHub, Jupyter Notebooks, Tableau, Excel</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="project-card">
+          <h3>1. Predicting Housing Prices</h3>
+          <p>Built linear and tree-based models on the Kaggle housing dataset. Performed feature engineering, hyperparameter tuning, and model evaluation using RMSE.</p>
+          <p><a href="#">View project →</a></p>
+        </div>
+        <div class="project-card">
+          <h3>2. Customer Segmentation Using K-Means</h3>
+          <p>Conducted clustering to segment customers based on purchasing behavior. Delivered insights for targeted marketing strategies.</p>
+          <p><a href="#">View project →</a></p>
+        </div>
+        <div class="project-card">
+          <h3>3. Sentiment Analysis of Tweets</h3>
+          <p>Used NLP techniques and logistic regression to classify sentiment. Cleaned text, tokenized data, and evaluated model using F1 score.</p>
+          <p><a href="#">View project →</a></p>
+        </div>
+        <div class="project-card">
+          <h3>4. Dashboard for Bike Share Trends</h3>
+          <p>Created an interactive dashboard in Tableau to analyze usage patterns, peak times, and seasonal trends.</p>
+          <p><a href="#">View project →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:student@example.com">student@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/username">github.com/username</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/username">linkedin.com/in/username</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Data Science Portfolio</p>
+  </footer>
+</body>
+</html>
